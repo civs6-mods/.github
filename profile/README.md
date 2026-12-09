@@ -10,7 +10,7 @@
 
 [简体中文](https://github.com/civs6-mods/.github/blob/main/profile/README.zh-CN.md) · **English**
 
-Bridges, Great Works organization and repeating spy missions: gameplay additions and quality-of-life tools for Civilization VI.
+Bridges, longer canals, Great Works organization and repeating spy missions: gameplay additions and quality-of-life tools for Civilization VI.
 
 [Browse repositories](https://github.com/orgs/civs6-mods/repositories) · [BridgeSpan](https://github.com/civs6-mods/BridgeSpan) · [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3838759919&l=english)
 
@@ -27,7 +27,7 @@ Build bridges across coast and lake tiles to connect the shores. Land units and 
 - One-tile stone bridges and two-/three-tile sea bridges, built through city production. A city can build multiple bridges.
 - Preview and choose between valid layouts, with bridge tiles and A/B shores highlighted.
 - Supports the Windows Steam edition of Civilization VI, Gathering Storm, single-player, including Harmony in Diversity.
-- **v41 is publicly available.** Subscribe and enable it in Additional Content; no external launcher is needed. Stone bridges require Engineering in the standard technology tree, or Arch with Harmony in Diversity. Sea bridges require Steel, and both types also require Shipbuilding.
+- **v53 is publicly available.** Subscribe and enable it in Additional Content; no external launcher is needed. Stone bridges require Engineering in the standard technology tree, or Arch with Harmony in Diversity. Sea bridges require Steel, and both types also require Shipbuilding.
 
 [English README](https://github.com/civs6-mods/BridgeSpan#readme) · [中文说明](https://github.com/civs6-mods/BridgeSpan/blob/main/README.zh-CN.md) · [Subscribe on Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3838759919&l=english) · [Source & issues](https://github.com/civs6-mods/BridgeSpan)
 
@@ -35,20 +35,29 @@ Build bridges across coast and lake tiles to connect the shores. Land units and 
 
 Organize the Great Works you already own with one click: preserve existing themes, form new combinations first, then improve supported placements.
 
-- **0.2.4 is publicly available for single-player.** No Harmony in Diversity dependency; also works alongside HD.
+- **0.3.1 is publicly available: single-player and multiplayer (beta).** No Harmony in Diversity dependency; also works alongside HD.
 - Includes installable Lua/XML source, bilingual documentation and offline regression checks in its own repository.
 
 [English README](https://github.com/civs6-mods/AutoTheme#readme) · [中文说明](https://github.com/civs6-mods/AutoTheme/blob/main/README.zh-CN.md) · [Subscribe on Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3840337211&l=english) · [Source & issues](https://github.com/civs6-mods/AutoTheme)
 
 ### SpyRepeat — Repeat Spy Missions
 
-Repeat manually assigned spy missions and counterspy duties, with independent controls for each spy in the native game UI. Pause when promotions, escape or target changes need your attention.
+Repeat manually assigned spy missions and counterspy duties, with independent controls for each spy. Pause when promotions, escape or target changes need your attention.
 
-- **0.2.4 single-player preview: source publicly available; not yet published to Steam Workshop.** Install from the repository using its README instructions.
-- Includes native mission-briefing controls, per-spy status in the espionage overview, bilingual documentation and offline regression checks. Turning repeat off preserves the current mission.
-- Partial real-game verification covers one Chinese Harmony in Diversity / Better Espionage Screen setup; see the project README for compatibility limits.
+- **1.0.0 is publicly available on Steam Workshop and GitHub.** Single-player; multiplayer and hotseat are not supported.
+- Toggle repeat in the espionage overview or the selected spy's unit-panel gear. Turning it off preserves the current mission.
 
-[English README](https://github.com/civs6-mods/SpyRepeat/blob/main/README.en.md) · [中文说明](https://github.com/civs6-mods/SpyRepeat#readme) · [Source](https://github.com/civs6-mods/SpyRepeat) · [Issues](https://github.com/civs6-mods/SpyRepeat/issues)
+[English README](https://github.com/civs6-mods/SpyRepeat#readme) · [中文说明](https://github.com/civs6-mods/SpyRepeat/blob/main/README.zh-CN.md) · [Subscribe on Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3852443670&l=english) · [Download](https://github.com/civs6-mods/SpyRepeat/releases/tag/v1.0.0)
+
+### CanalSpan — Canal Extensions
+
+Connect waterways with straight two- and three-tile canals, built and repaired as one route. The original one-tile Canal remains available to humans and AI.
+
+- **0.5.1 single-player preview is available on GitHub; not yet on Steam Workshop.** Requires Gathering Storm.
+- Long canals are human-only. Pillaging any completed segment damages the whole route; one repair project restores it.
+- HD, CQUI and Concise UI were each tested with BridgeSpan. Multiplayer/hotseat are disabled; Yang Guang compatibility is in progress.
+
+[English README](https://github.com/civs6-mods/CanalSpan#readme) · [中文说明](https://github.com/civs6-mods/CanalSpan/blob/main/README.zh-CN.md) · [Download preview](https://github.com/civs6-mods/CanalSpan/releases/tag/v0.5.1-preview) · [Issues](https://github.com/civs6-mods/CanalSpan/issues)
 
 Check each project README for installation requirements, gameplay limitations and verification scope.
 

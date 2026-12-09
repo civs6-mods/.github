@@ -10,7 +10,7 @@
 
 **简体中文** · [English](https://github.com/civs6-mods/.github/blob/main/profile/README.md)
 
-自由造桥、巨作整理与间谍任务循环，为《文明 VI》增加玩法和便利功能。
+自由造桥、长运河、巨作整理与间谍任务循环，为《文明 VI》增加玩法和便利功能。
 
 [浏览仓库](https://github.com/orgs/civs6-mods/repositories) · [BridgeSpan](https://github.com/civs6-mods/BridgeSpan) · [Steam 创意工坊](https://steamcommunity.com/sharedfiles/filedetails/?id=3838759919)
 
@@ -27,7 +27,7 @@
 - 1 格石桥，以及 2 格、3 格跨海大桥，由城市生产；同一城市可以建多座。
 - 多个合法桥位可预览并选择方案，预览显示桥身及 A/B 两岸。
 - 支持 Windows Steam《文明 VI：风云变幻》单人游戏，支持与《和而不同》搭配使用。
-- **v41 已公开发布**；订阅并在“额外内容”启用，无需外部启动器。原版石桥需要“工程”，《和而不同》中需要“拱券”；跨海大桥需要“钢铁”，两类桥均需要“造船术”。
+- **v53 已公开发布**；订阅并在“额外内容”启用，无需外部启动器。原版石桥需要“工程”，《和而不同》中需要“拱券”；跨海大桥需要“钢铁”，两类桥均需要“造船术”。
 
 [中文说明](https://github.com/civs6-mods/BridgeSpan/blob/main/README.zh-CN.md) · [English README](https://github.com/civs6-mods/BridgeSpan#readme) · [订阅 Steam 工坊](https://steamcommunity.com/sharedfiles/filedetails/?id=3838759919&l=schinese) · [源码与 Issues](https://github.com/civs6-mods/BridgeSpan)
 
@@ -35,20 +35,29 @@
 
 点击一次，整理自己已经拥有的巨作：保留已有主题，先组合新主题，再改善剩余藏品的存放。
 
-- **0.2.4 已公开发布，适用于单机。** 不依赖《和而不同》，也可与其搭配使用。
+- **0.3.1 已公开发布，支持单人和联机测试版。** 不依赖《和而不同》，也可与其搭配使用。
 - 独立仓库包含可安装 Lua/XML 源码、双语文档和离线回归。
 
 [中文说明](https://github.com/civs6-mods/AutoTheme/blob/main/README.zh-CN.md) · [English README](https://github.com/civs6-mods/AutoTheme#readme) · [订阅 Steam 工坊](https://steamcommunity.com/sharedfiles/filedetails/?id=3840337211&l=schinese) · [源码与 Issues](https://github.com/civs6-mods/AutoTheme)
 
 ### SpyRepeat 间谍任务循环
 
-重复已经手动安排的间谍任务和反间谍执勤，每名间谍在游戏原生界面中独立控制。遇到晋升、逃跑或目标变化时暂停，等待玩家处理。
+重复已经手动安排的间谍任务和反间谍执勤，每名间谍独立控制。遇到晋升、逃跑或目标变化时暂停，等待玩家处理。
 
-- **0.2.4 单机预览版，源码已公开，尚未发布 Steam 创意工坊。** 可按仓库 README 的说明从源码安装。
-- 包含原生任务简报中的循环选项、间谍总览中的逐人状态、双语文档和离线回归。关闭循环不会打断当前任务。
-- 已在一套中文《和而不同》/ Better Espionage Screen 组合中完成部分实机验证，兼容边界详见项目 README。
+- **1.0.0 已发布 Steam 创意工坊和 GitHub。** 适用于单人，不支持联机和热座。
+- 在间谍总览或所选间谍的单位面板齿轮按钮中开关循环；关闭循环不会打断当前任务。
 
-[中文说明](https://github.com/civs6-mods/SpyRepeat#readme) · [English README](https://github.com/civs6-mods/SpyRepeat/blob/main/README.en.md) · [源码](https://github.com/civs6-mods/SpyRepeat) · [Issues](https://github.com/civs6-mods/SpyRepeat/issues)
+[中文说明](https://github.com/civs6-mods/SpyRepeat/blob/main/README.zh-CN.md) · [English README](https://github.com/civs6-mods/SpyRepeat#readme) · [订阅 Steam 工坊](https://steamcommunity.com/sharedfiles/filedetails/?id=3852443670&l=schinese) · [下载](https://github.com/civs6-mods/SpyRepeat/releases/tag/v1.0.0)
+
+### CanalSpan 运河扩展
+
+用两格、三格直线运河连接水道，整条统一建造和修复。保留原版单格运河，玩家和 AI 都可以继续使用。
+
+- **0.5.1 单人测试版已发布 GitHub，尚未上传 Steam 工坊。** 需要《风云变幻》。
+- 长运河仅供人类玩家新建；完工后任意格受损则全条受损，一次修复恢复全条。
+- HD、CQUI、Concise UI 分别搭配自由造桥的代表流程已验收；联机和热座禁用，杨广兼容正在补充。
+
+[中文说明](https://github.com/civs6-mods/CanalSpan/blob/main/README.zh-CN.md) · [English README](https://github.com/civs6-mods/CanalSpan#readme) · [下载测试版](https://github.com/civs6-mods/CanalSpan/releases/tag/v0.5.1-preview) · [问题反馈](https://github.com/civs6-mods/CanalSpan/issues)
 
 安装要求、玩法限制和验证范围以各项目 README 为准。
 
