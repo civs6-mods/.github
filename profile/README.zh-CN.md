@@ -55,7 +55,7 @@
 
 - **0.5.1 单人测试版已发布 GitHub，尚未上传 Steam 工坊。** 需要《风云变幻》。
 - 长运河仅供人类玩家新建；完工后任意格受损则全条受损，一次修复恢复全条。
-- HD、CQUI、Concise UI 分别搭配自由造桥的代表流程已验收；联机和热座禁用，杨广兼容正在补充。
+- HD、CQUI、Concise UI 分别搭配自由造桥的代表流程已验收；联机和热座禁用，长运河不自动继承杨广对原版运河的专属能力。
 
 [中文说明](https://github.com/civs6-mods/CanalSpan/blob/main/README.zh-CN.md) · [English README](https://github.com/civs6-mods/CanalSpan#readme) · [下载测试版](https://github.com/civs6-mods/CanalSpan/releases/tag/v0.5.1-preview) · [问题反馈](https://github.com/civs6-mods/CanalSpan/issues)
 
