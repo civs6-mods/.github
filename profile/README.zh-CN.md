@@ -57,7 +57,7 @@
 - 长运河仅供人类玩家新建；完工后任意格受损则全条受损，一次修复恢复全条。
 - 0.5.1 已验证 HD、CQUI、Concise UI 各自搭配自由造桥的代表流程；联机和热座禁用，长运河不自动继承杨广对原版运河的专属能力。
 
-[中文说明](https://github.com/civs6-mods/CanalSpan/blob/main/README.zh-CN.md) · [English README](https://github.com/civs6-mods/CanalSpan#readme) · [订阅 Steam 工坊](https://steamcommunity.com/sharedfiles/filedetails/?id=3853899614&l=schinese) · [下载 0.6.0](https://raw.githubusercontent.com/civs6-mods/CanalSpan/292edfe1f159c498f70b74c4a6250ffbf52be4c2/CanalSpan-0.6.0-preview.zip) · [问题反馈](https://github.com/civs6-mods/CanalSpan/issues)
+[中文说明](https://github.com/civs6-mods/CanalSpan/blob/main/README.zh-CN.md) · [English README](https://github.com/civs6-mods/CanalSpan#readme) · [订阅 Steam 工坊](https://steamcommunity.com/sharedfiles/filedetails/?id=3853899614&l=schinese) · [下载 0.6.0](https://github.com/civs6-mods/CanalSpan/releases/tag/v0.6.0-preview) · [问题反馈](https://github.com/civs6-mods/CanalSpan/issues)
 
 安装要求、玩法限制和验证范围以各项目 README 为准。
 

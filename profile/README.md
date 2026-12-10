@@ -57,7 +57,7 @@ Connect waterways with straight two- and three-tile canals, built and repaired a
 - Long canals are human-only. Pillaging any completed segment damages the whole route; one repair project restores it.
 - On 0.5.1, HD, CQUI and Concise UI were each tested with BridgeSpan. Multiplayer/hotseat are disabled; Long Canal does not automatically inherit Yang Guang's native-canal abilities.
 
-[English README](https://github.com/civs6-mods/CanalSpan#readme) · [中文说明](https://github.com/civs6-mods/CanalSpan/blob/main/README.zh-CN.md) · [Subscribe on Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3853899614&l=english) · [Download 0.6.0](https://raw.githubusercontent.com/civs6-mods/CanalSpan/292edfe1f159c498f70b74c4a6250ffbf52be4c2/CanalSpan-0.6.0-preview.zip) · [Issues](https://github.com/civs6-mods/CanalSpan/issues)
+[English README](https://github.com/civs6-mods/CanalSpan#readme) · [中文说明](https://github.com/civs6-mods/CanalSpan/blob/main/README.zh-CN.md) · [Subscribe on Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3853899614&l=english) · [Download 0.6.0](https://github.com/civs6-mods/CanalSpan/releases/tag/v0.6.0-preview) · [Issues](https://github.com/civs6-mods/CanalSpan/issues)
 
 Check each project README for installation requirements, gameplay limitations and verification scope.
 
