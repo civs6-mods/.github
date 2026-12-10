@@ -49,15 +49,15 @@ Repeat manually assigned spy missions and counterspy duties, with independent co
 
 [English README](https://github.com/civs6-mods/SpyRepeat#readme) · [中文说明](https://github.com/civs6-mods/SpyRepeat/blob/main/README.zh-CN.md) · [Subscribe on Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3852443670&l=english) · [Download](https://github.com/civs6-mods/SpyRepeat/releases/tag/v1.0.0)
 
-### CanalSpan — Canal Extensions
+### CanalSpan — Build Your Own Canals
 
 Connect waterways with straight two- and three-tile canals, built and repaired as one route. The original one-tile Canal remains available to humans and AI.
 
-- **0.5.1 single-player preview is available on GitHub; not yet on Steam Workshop.** Requires Gathering Storm.
+- **0.6.0 is available on Steam Workshop and GitHub.** Requires Gathering Storm in single-player.
 - Long canals are human-only. Pillaging any completed segment damages the whole route; one repair project restores it.
-- HD, CQUI and Concise UI were each tested with BridgeSpan. Multiplayer/hotseat are disabled; Long Canal does not automatically inherit Yang Guang's native-canal abilities.
+- On 0.5.1, HD, CQUI and Concise UI were each tested with BridgeSpan. Multiplayer/hotseat are disabled; Long Canal does not automatically inherit Yang Guang's native-canal abilities.
 
-[English README](https://github.com/civs6-mods/CanalSpan#readme) · [中文说明](https://github.com/civs6-mods/CanalSpan/blob/main/README.zh-CN.md) · [Download preview](https://github.com/civs6-mods/CanalSpan/releases/tag/v0.5.1-preview) · [Issues](https://github.com/civs6-mods/CanalSpan/issues)
+[English README](https://github.com/civs6-mods/CanalSpan#readme) · [中文说明](https://github.com/civs6-mods/CanalSpan/blob/main/README.zh-CN.md) · [Subscribe on Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3853899614&l=english) · [Download 0.6.0](https://github.com/civs6-mods/CanalSpan/releases/tag/v0.6.0-preview) · [Issues](https://github.com/civs6-mods/CanalSpan/issues)
 
 Check each project README for installation requirements, gameplay limitations and verification scope.
 
