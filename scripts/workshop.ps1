@@ -56,7 +56,8 @@ $http = @{ TimeoutSec = 18; MaximumRetryCount = 2; RetryIntervalSec = 3 }
 $response = Invoke-RestMethod -Uri $endpoint -Method Post -Body $body @http
 $dir = Join-Path $PSScriptRoot '../assets/workshop'
 New-Item -ItemType Directory -Force -Path $dir | Out-Null
-$date = [DateTime]::UtcNow.AddHours(8).ToString('yyyy-MM-dd')
+$now = [DateTime]::UtcNow.AddHours(8)
+$date = $now.ToString('yyyy-MM-dd')
 foreach ($name in $mods.Keys) {
     $id = $mods[$name]
     $item = @($response.response.publishedfiledetails | Where-Object publishedfileid -EQ $id)
@@ -83,3 +84,5 @@ foreach ($name in $mods.Keys) {
         Set-Content -LiteralPath "$dir/$name.$language.svg" -Value $badge -Encoding utf8
     }
 }
+. "$PSScriptRoot/history.ps1"
+Update-WorkshopHistory $response.response.publishedfiledetails $mods $now (Join-Path $PSScriptRoot '../stats')

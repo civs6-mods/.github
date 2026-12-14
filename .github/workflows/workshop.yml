@@ -9,6 +9,7 @@ on:
     paths:
       - .github/workflows/workshop.yml
       - scripts/workshop.ps1
+      - scripts/history.ps1
 
 permissions:
   contents: write
@@ -29,7 +30,7 @@ jobs:
         run: ./scripts/workshop.ps1
       - name: Publish changed badges
         run: |
-          git add -- assets/workshop/*.svg
+          git add -- assets/workshop/*.svg stats/daily.csv stats/README.md
           if git diff --cached --quiet; then exit 0; fi
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'

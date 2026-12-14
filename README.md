@@ -18,3 +18,5 @@
 模组 README 引用 `assets/workshop/<仓库名>.en.svg` 或 `assets/workshop/<仓库名>.zh-CN.svg`。新增模组时在 [脚本](scripts/workshop.ps1) 的映射表中填写仓库名和工坊 ID，再把相应的图片链接放进模组 README。用 PowerShell 7.2 或更高版本运行 `./scripts/workshop.ps1` 可在本地生成图片。
 
 订阅数据缺失或无效时，工作流停止发布，已有图片保留上次更新日期。GitHub 图片缓存可能造成显示延迟。工作流只写入本仓库，无需跨仓库令牌。
+
+[查看五款模组的每日访客、订阅和收藏变化](stats/README.md) · [下载历史 CSV](stats/daily.csv)
