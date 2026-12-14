@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="226" height="20" role="img" aria-label="Steam subscribers 7 · 2026-12-14">
+  <title>Steam subscribers 7 · 2026-12-14</title>
+  <rect width="226" height="20" rx="3" fill="#183550"/>
+  <rect x="118" width="26" height="20" fill="#08765f"/>
+  <g fill="#fff" font-family="Verdana,DejaVu Sans,sans-serif" font-size="11" text-anchor="middle">
+    <text x="59" y="14">Steam subscribers</text>
+    <text x="131" y="14" font-weight="bold">7</text>
+    <text x="185" y="14" fill="#d7e9fa">2026-12-14</text>
+
+  </g>
+</svg>
