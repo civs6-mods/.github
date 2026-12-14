@@ -1,12 +1,12 @@
 # 文明 VI 创意工坊每日统计
 
-采样时间为北京时间 2026-12-14 17:46。查看 [历史数据](daily.csv)。
+采样时间为北京时间 2026-12-14 17:47。查看 [历史数据](daily.csv)。
 
 | 模组 | 不重复访客 | 新增访客 | 当前订阅 | 新增订阅 | 订阅净增 | 当前收藏 | 收藏净增 |
 |:---|---:|---:|---:|---:|---:|---:|---:|
 | [BridgeSpan](https://steamcommunity.com/sharedfiles/filedetails/?id=3838759919) | 10327 | — | 4853 | — | — | 283 | — |
 | [AutoTheme](https://steamcommunity.com/sharedfiles/filedetails/?id=3840337211) | 1966 | — | 1443 | — | — | 65 | — |
-| [CanalSpan](https://steamcommunity.com/sharedfiles/filedetails/?id=3853899614) | 546 | — | 249 | — | — | 25 | — |
+| [CanalSpan](https://steamcommunity.com/sharedfiles/filedetails/?id=3853899614) | 547 | — | 249 | — | — | 25 | — |
 | [SpyRepeat](https://steamcommunity.com/sharedfiles/filedetails/?id=3852443670) | 71 | — | 25 | — | — | 4 | — |
 | [DifficultySync](https://steamcommunity.com/sharedfiles/filedetails/?id=3855665314) | 26 | — | 7 | — | — | 0 | — |
 
