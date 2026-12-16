@@ -1,14 +1,14 @@
 # 文明 VI 创意工坊每日统计
 
-采样时间为北京时间 2026-12-16 03:32。查看 [历史数据](daily.csv)。
+采样时间为北京时间 2026-12-16 19:44。查看 [历史数据](daily.csv)。
 
 | 模组 | 不重复访客 | 新增访客 | 当前订阅 | 新增订阅 | 订阅净增 | 当前收藏 | 收藏净增 |
 |:---|---:|---:|---:|---:|---:|---:|---:|
-| [BridgeSpan](https://steamcommunity.com/sharedfiles/filedetails/?id=3838759919) | 10720 | — | 5053 | — | — | 287 | — |
-| [AutoTheme](https://steamcommunity.com/sharedfiles/filedetails/?id=3840337211) | 2042 | — | 1487 | — | — | 66 | — |
-| [CanalSpan](https://steamcommunity.com/sharedfiles/filedetails/?id=3853899614) | 679 | — | 316 | — | — | 27 | — |
-| [SpyRepeat](https://steamcommunity.com/sharedfiles/filedetails/?id=3852443670) | 87 | — | 34 | — | — | 5 | — |
-| [DifficultySync](https://steamcommunity.com/sharedfiles/filedetails/?id=3855665314) | 93 | — | 30 | — | — | 2 | — |
+| [BridgeSpan](https://steamcommunity.com/sharedfiles/filedetails/?id=3838759919) | 10848 | — | 5121 | — | — | 288 | — |
+| [AutoTheme](https://steamcommunity.com/sharedfiles/filedetails/?id=3840337211) | 2065 | — | 1504 | — | — | 66 | — |
+| [CanalSpan](https://steamcommunity.com/sharedfiles/filedetails/?id=3853899614) | 728 | — | 352 | — | — | 27 | — |
+| [SpyRepeat](https://steamcommunity.com/sharedfiles/filedetails/?id=3852443670) | 93 | — | 40 | — | — | 5 | — |
+| [DifficultySync](https://steamcommunity.com/sharedfiles/filedetails/?id=3855665314) | 118 | — | 35 | — | — | 3 | — |
 
 变化量按相邻两天采样值相减。新增订阅取累计订阅数的变化，订阅净增和收藏净增包含取消操作。首次采样或前一天缺少数据时显示「—」。
 
